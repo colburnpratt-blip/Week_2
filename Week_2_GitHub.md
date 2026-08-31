@@ -4,6 +4,12 @@ title: "Literature Review Guidance"
 
 # Literature Review Guidance
 
+## Colburn Pratt
+
+## August 30, 2026
+
+## Week 2 Assignment
+
 ## Overview
 
 As part of your literature review project, you are required to read
@@ -20,10 +26,8 @@ support your upcoming capstone project.
 terest and your anticipated capstone project. The paper should be from
 reputable journals or conference proceedings.
 
-- Ensure there is no overlap of selected papers within your group.
-You must coordinate with your team members to confirm that everyone is
-reviewing unique papers. Failure to ensure unique selections within your
-group will result in a deduction of points.
+Health risks for the population living near petrochemical industrial
+complexes. 2. Adverse health outcomes other than cancer
 
 ### 2. Summary and Analysis
 
